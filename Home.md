@@ -1,5 +1,35 @@
 #### Welcome to the gdr-verderena.github.io wiki!
 
+
+# Sumário Executivo
+
+Foi proposto por G.D.R Verderena, um projeto que visa a modelar um Website Estático (Jekyll) para a publicação e gestão de conteúdos/noticias sobre o Grupo Desportivo, Recreativo e Cultural.
+
+Neste documento, fazemos a especificação dos várias funcionalidades e aspectos referentes a todo o desenvolvimento do Projecto. Começamos por situar o leitor deste relatório através da exposição do projeto que nos foi proposto desenvolver e o respetivo contexto em que está inserido.
+ 
+Fazemos uma análise e descrição dos requisitos a serem suportados pelo sistema bem como a modelação dos requisitos funcionais.
+
+
+# Especificação dos requisitos do sistema
+
+## Requisitos Não Funcionais
+
+> _*Requisitos não funcionais são os requisitos relacionados ao uso da aplicação em termos de desempenho, usabilidade, confiabilidade, segurança, disponibilidade, manutenção e tecnologias envolvidas_
+
+
+| ID  	| Descrição                                                               	| Classificação 	|
+|-----	|-------------------------------------------------------------------------	|---------------	|
+| RF1 	| O Sistema deverá ser constituído numa componente Web.                   	| AMBIENTAL     	|
+| RF2 	| O Sistema deverá ser compatível aos principais Web Browsers.            	| QUALIDADE     	|
+| RF3 	| O Sistema deverá ser Responsive aos principais Devices Existentes       	| QUALIDADE     	|
+| RF4 	| O Sistema deverá ser implementado com uma perspetiva Estática Front-end 	| AMBIENTAL     	|
+
+
+## Requisitos Funcionais
+
+> _*Requisito funcional define uma função de um sistema de software ou seu componente. O requisito funcional representa o que o software faz, em termos de tarefas e serviços._
+
+
 ## Características do Projeto:
 
 - O projecto servirá como plataforma de Noticias e eventos para a associação 
