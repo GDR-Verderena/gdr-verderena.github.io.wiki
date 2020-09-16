@@ -6,4 +6,4 @@
 ---
 
 - [Sidebar](_sidebar)
-- [Rodapé](_Footer)
+- [Rodapé](_footer)
