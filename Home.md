@@ -29,6 +29,37 @@ Fazemos uma análise e descrição dos requisitos a serem suportados pelo sistem
 
 > _*Requisito funcional define uma função de um sistema de software ou seu componente. O requisito funcional representa o que o software faz, em termos de tarefas e serviços._
 
+###  Identificação dos módulos do sistema
+
+
+| MODULO 	| NOME                                	|
+|--------	|-------------------------------------	|
+| M1     	| Posts (Noticias)                    	|
+| M2     	| Partilha (Share Noticias / Website) 	|
+| M3     	| Comunicação (Contact)               	|
+
+### Identificação e classificação dos requisitos funcionais
+
+
+| MODULO 	| ID  	| DESCRIÇÃO                                                                                                                                                                	| PRIORIDADE  	|
+|--------	|-----	|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|-------------	|
+| M1     	| RF1 	| O sistema deverá permitir adicionar uma imagem de thumbnail na noticia em questão.                                                                                       	| Must have   	|
+| M1     	| RF2 	| O sistema deverá permitir adicionar tags do post/noticia afim de poder haver uma organização e filtragem dos mesmos                                                      	| Must have   	|
+| M1     	| RF3 	| O sistema deverá permitir identificar o autor, data , titlo, descrição, imagem, categoria  tags, bem como um pequene excerto da noticia com 157 Caracteres como preview  	| Must have   	|
+| M2     	| RF4 	| O sistema deverá permitir que o utilizador possa partilhar em inumeras redes sociais as noticias.                                                                        	| Must have   	|
+| M2     	| RF5 	| O sistema terá SEO tools como  META TAGS para que a partilha e a procura tenham uma maior performance e visibilidade pelos navegadores web e redes sociais               	| Must have   	|
+| M3     	| RF6 	| O sistema deverá permitir a comunicação via email a partir do formulário de contactos                                                                                    	| Must have   	|
+| M3     	| RF7 	| O sistema deverá ter um formulário para que os utilizador possam subscrever                                                                                              	| Should have 	|
+| M3     	| RF8 	| O sistema deverá enviar notificação aos utilizadores sobre novas noticias                                                                                                	| Won't have  	|
+
+
+
+# Proposta das tecnologias a utilizar
+
+Para a implementação do sistema propomos uma implementação estática
+
+Para implementação pode ser feito uso das tecnologias web que usem Frontend (Boostrap 4), poderia dar-se uso, de Javascript, nomeadamente, (vanilla ), para tratar da apresentação da página ao utilizador com a capacidade de fazer, chamadas à API, assincronamente.
+
 
 ## Características do Projeto:
 
