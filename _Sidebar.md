@@ -1,6 +1,6 @@
 ### [Home](home)
 
-- [Post](Post)
+- [Post](Posts)
 
 
 ---
