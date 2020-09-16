@@ -44,6 +44,19 @@ eg.
 
 Exemplo:
 
+````
+---
+layout: post
+title: "Responsive Web Design (RWD)"
+date: 2020-09-07
+author: João Gomes
+description: It'll blow your mind.
+featured-image: https://via.placeholder.com/2000?text=Visitem+gdr-verderena.github.io
+categories: Informação
+tags: desporto atletismo futsal
+ 
+---
+````
 
 
 # Responsive para vários dispositivos
