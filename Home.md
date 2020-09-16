@@ -61,6 +61,8 @@ Para a implementação do sistema propomos uma implementação estática
 Para implementação pode ser feito uso das tecnologias web que usem Frontend (Boostrap 4), poderia dar-se uso, de Javascript, nomeadamente, (vanilla ), para tratar da apresentação da página ao utilizador com a capacidade de fazer, chamadas à API, assincronamente.
 
 
+
+
 ## Características do Projeto:
 
 - O projecto servirá como plataforma de Noticias e eventos para a associação 
@@ -75,7 +77,9 @@ Para implementação pode ser feito uso das tecnologias web que usem Frontend (B
 
 - A API que é utilizada será share api msd, que neste momento apenas tem uma limitada compatibilidade de browsers
 
-- Visto o projecto não ter uma base de dados, de modo a melhorar a performance e agilidade do website, as imagens de publicação aconselham-se a ser imagens provenientes de outras plataformas que a alojam (facebook, instagram ...) logo as imagens serám passadas pelo seu URL. eg. 
+- Visto o projecto não ter uma base de dados, de modo a melhorar a performance e agilidade do website, as imagens de publicação aconselham-se a ser imagens provenientes de outras plataformas que a alojam (facebook, instagram ...) logo as imagens serám passadas pelo seu URL.
+
+ eg. 
 
 https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_978080268019378688_n.jpg?_nc_cat=104&_nc_sid=730e14&_nc_ohc=LYv0tBnfD74AX_Ofbwt&_nc_ht=scontent.flis9-1.fna&oh=65a72279b5e0ba3ceaf69bef82527c1b&oe=5F77B41A
 
@@ -85,14 +89,15 @@ https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_97808
 
 O formato do Ficheiro terá de seguir a mesma regra de sintax. Que será a seguinte:
 
-````
+```
 ano-mês-dia-titulo.md
-`````
+```
+
 eg.
 
-````
+```
 2020-09-05-titulo.md
-````
+```
 
 ### Conteudo do Post:
  
@@ -105,7 +110,7 @@ eg.
 
 Exemplo:
 
-````
+```markdown
 ---
 layout: post
 title: "Responsive Web Design (RWD)"
@@ -117,7 +122,8 @@ categories: Informação
 tags: desporto atletismo futsal
  
 ---
-````
+```
+
 [EXEMPLO DE ESCRITA DE UM POST](https://github.com/GDR-Verderena/gdr-verderena.github.io/wiki/Posts)
 
 # Responsive para vários dispositivos
@@ -145,6 +151,7 @@ O site não irá ter a funcionalidade de automatização de enviou de emails qua
 
 
 
+# Glossário
 
 
 
