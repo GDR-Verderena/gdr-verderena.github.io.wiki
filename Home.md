@@ -2,6 +2,17 @@
 
 ## Características do Projeto:
 
+- O projecto servirá como plataforma de Noticias e eventos para a associação 
+
+- As notícias/conteúdos serão identificados se o utilizador quiser através de "tags" 
+
+- As tags acompanham a funcionalidade de filtrar os conteúdos e notícias 
+
+- Devido a framework jekkyl teremos de ter as páginas de tags _á priori_, neste momento existem as tags: desporto, atletismo, futebol, Futsal, informação, celebração 
+
+- O conteúdos/notícias podem ser partilhados através de redes sociais
+
+- A API que é utilizada será share api msd, que neste momento apenas tem uma limitada compatibilidade de browsers
 
 - Visto o projecto não ter uma base de dados, de modo a melhorar a performance e agilidade do website, as imagens de publicação aconselham-se a ser imagens provenientes de outras plataformas que a alojam (facebook, instagram ...) logo as imagens serám passadas pelo seu URL. eg. 
 
@@ -29,6 +40,34 @@ eg.
 - description
 - category
 - image-url
+- tags
+
+Exemplo:
+
+
+
+# Responsive para vários dispositivos
+
+- O website utiliza uma framework de front-end bastante competente Bootstrap 4 carregada através de CDN
+
+- Utiliza também uma api de vibrate quando chamada a função para partilha para tornar a experiência do utilizador mais emersiva 
+
+
+# FormSubmit 
+
+De maneira a reduzir custo e visto o website ser maioritariamente estático a solução encontrada para contacto via email foi utilizar a submissão de Formulário que será utilizada na secção de contactos e Subscribe 
+
+Para a criação de uma lista de emails será questionado o cliente "gdr" se estes querem configurar a sua conta de email "Google" de maneira a terem um grupo para os contactos que pretendam subscrever. 
+
+Deste modo o custo será diminuído pela não utilização de um servidor SMTP
+
+
+Mas Devido a isso
+
+O site não irá ter a funcionalidade de automatização de enviou de emails quando um post é submetido. 
+
+
+
 
 
 
