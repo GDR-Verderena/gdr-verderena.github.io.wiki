@@ -57,7 +57,7 @@ tags: desporto atletismo futsal
  
 ---
 ````
-
+[EXEMPLO DE ESCRITA DE UM POST](https://github.com/GDR-Verderena/gdr-verderena.github.io/wiki/Posts)
 
 # Responsive para vários dispositivos
 
