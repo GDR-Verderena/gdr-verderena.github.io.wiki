@@ -90,8 +90,6 @@ if (isAwesome){
   return true
 }
 ```
- # Exemplo de como o post irá ficar
-
 
 GitHub supports many extras in Markdown that help you reference and link to people. If you ever want to direct a comment at someone, you can prefix their name with an @ symbol: Hey @Joaosilgo — love your sweater!
 
@@ -107,6 +105,8 @@ And, of course emoji!
 
 
 
+
+ #  Exemplo de como o post irá ficar
 
 
 Approach to web design that makes web pages render well on a variety of devices and window or screen sizes.
