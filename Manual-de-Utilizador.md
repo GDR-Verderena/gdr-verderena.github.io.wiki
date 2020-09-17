@@ -84,10 +84,11 @@ Ir a [https://github.com/GDR-Verderena/gdr-verderena.github.io](https://github.c
 
 Realizar Login Na página no Canto Superior Direito
 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github01.PNG =250x)
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github01.PNG){ width=50% }
+
 ![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github002.PNG)
 
-# Posts
+
 ![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github02.PNG) 
 ![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github03.PNG) 
 ![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github04.PNG) 
