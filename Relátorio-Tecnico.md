@@ -1,4 +1,4 @@
-#### Welcome to the gdr-verderena.github.io wiki!
+#### Relátorio Tecnico
 
 
 # Sumário Executivo
@@ -75,7 +75,8 @@ Para implementação pode ser feito uso das tecnologias web que usem Frontend (B
 
 - O conteúdos/notícias podem ser partilhados através de redes sociais
 
-- A API que é utilizada será share api msd, que neste momento apenas tem uma limitada compatibilidade de browsers
+- A API que é utilizada será Navigator.share(), que neste momento apenas tem uma limitada compatibilidade de browsers
+[Navigator Share](https://developer.mozilla.org/en-US/docs/Web/API/Navigator/share)
 
 - Visto o projecto não ter uma base de dados, de modo a melhorar a performance e agilidade do website, as imagens de publicação aconselham-se a ser imagens provenientes de outras plataformas que a alojam (facebook, instagram ...) logo as imagens serám passadas pelo seu URL.
 
@@ -83,9 +84,16 @@ Para implementação pode ser feito uso das tecnologias web que usem Frontend (B
 
 https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_978080268019378688_n.jpg?_nc_cat=104&_nc_sid=730e14&_nc_ohc=LYv0tBnfD74AX_Ofbwt&_nc_ht=scontent.flis9-1.fna&oh=65a72279b5e0ba3ceaf69bef82527c1b&oe=5F77B41A
 
+```markdown
+
+![titulo](https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_978080268019378688_n.jpg?_nc_cat=104&_nc_sid=730e14&_nc_ohc=LYv0tBnfD74AX_Ofbwt&_nc_ht=scontent.flis9-1.fna&oh=65a72279b5e0ba3ceaf69bef82527c1b&oe=5F77B41A)
 
 
-### Post Format
+```
+
+
+
+### Post Formato
 
 O formato do Ficheiro terá de seguir a mesma regra de sintax. Que será a seguinte:
 
@@ -101,12 +109,14 @@ eg.
 
 ### Conteudo do Post:
  
-- layout
-- title
-- description
-- category
-- image-url
-- tags
+layout
+title
+date
+author
+description
+featured-image
+categories
+tags
 
 Exemplo:
 
@@ -130,21 +140,16 @@ tags: desporto atletismo futsal
 
 - O website utiliza uma framework de front-end bastante competente Bootstrap 4 carregada através de CDN
 
-- Utiliza também uma api de vibrate quando chamada a função para partilha para tornar a experiência do utilizador mais emersiva 
-
+- Utiliza também uma Vibrate API quando chamada a função para partilha para tornar a experiência do utilizador mais imersa
+[Vibrate API](https://developer.mozilla.org/en-US/docs/Web/API/Vibration_API)
 
 # FormSubmit 
 
-De maneira a reduzir custo e visto o website ser maioritariamente estático a solução encontrada para contacto via email foi utilizar a submissão de Formulário que será utilizada na secção de contactos e Subscribe 
+De maneira a reduzir custo e visto o website ser maioritariamente estático a solução encontrada para contacto via email foi utilizar a submissão de Formulário que será utilizada na secção de contactos e Subscribe [FormSubmit](https://formsubmit.co/)
 
-Para a criação de uma lista de emails será questionado o cliente "gdr" se estes querem configurar a sua conta de email "Google" de maneira a terem um grupo para os contactos que pretendam subscrever. 
+Para a criação de uma lista de emails será questionado o cliente "gdr" se estes querem configurar a sua conta de email (Google) de maneira a terem um grupo para os contactos que pretendam subscrever. 
 
-Deste modo o custo será diminuído pela não utilização de um servidor SMTP
-
-
-Mas Devido a isso
-
-O site não irá ter a funcionalidade de automatização de enviou de emails quando um post é submetido. 
+Deste modo o custo será diminuído pela não utilização de um servidor SMTP, Mas Devido a isso ,o site não irá ter a funcionalidade de automatização de enviou de emails quando um post é submetido. 
 
 
 
