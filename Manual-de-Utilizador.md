@@ -74,10 +74,26 @@ Os sites gerados por meio deste serviço são hospedados como subdomínios do do
 
  Quando o domínio personalizado é definido em um repositório GitHub Pages, um certificado Let's Encrypt para ele é gerado automaticamente. Uma vez que o certificado foi gerado, o Enforce HTTPS pode ser configurado para o site do repositório para redirecionar de forma transparente todas as solicitações HTTP para HTTPS. 
 
+[Ver Informações adicionais](https://docs.github.com/en/github/working-with-github-pages/about-github-pages)
 
-# Configuração
+# Utilização
 
  Visto que a estrutura do projeto é composta por 4 ficheiros distintos, para cada maquina temos de configurar o path ou o caminho da diretória desses ficheiros então a alteração a realizar deverá alterar o *Path* no ficheiro Projeto.Lisp
+
+Ir a [https://github.com/GDR-Verderena/gdr-verderena.github.io](https://github.com/GDR-Verderena/gdr-verderena.github.io)
+
+Realizar Login Na página no Canto Superior Direito
+
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github01.PNG?token=AEBUSUN2W3F77NQ3PQJYGIS7MLA7E) 
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github002.PNG?token=AEBUSUKHWYIJYUWHY2Y3L2K7MLBCW)
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github02.PNG?token=AEBUSUN2W3F77NQ3PQJYGIS7MLA7E) 
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github03.PNG?token=AEBUSUN2W3F77NQ3PQJYGIS7MLA7E) 
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github04.PNG?token=AEBUSUN2W3F77NQ3PQJYGIS7MLA7E) 
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github05.PNG?token=AEBUSUN2W3F77NQ3PQJYGIS7MLA7E) 
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github06.PNG?token=AEBUSUN2W3F77NQ3PQJYGIS7MLA7E) 
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github07.PNG?token=AEBUSUN2W3F77NQ3PQJYGIS7MLA7E) 
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github08.PNG?token=AEBUSUN2W3F77NQ3PQJYGIS7MLA7E) 
+![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github09.PNG?token=AEBUSUN2W3F77NQ3PQJYGIS7MLA7E) 
 
 ```Lisp
 (defun diretoria-atual ()
