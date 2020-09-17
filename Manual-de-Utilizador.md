@@ -82,12 +82,83 @@ Os sites gerados por meio deste serviço são hospedados como subdomínios do do
 
 Ir a [https://github.com/GDR-Verderena/gdr-verderena.github.io](https://github.com/GDR-Verderena/gdr-verderena.github.io)
 
-Realizar Login Na página no Canto Superior Direito
 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github01.PNG){ width=50% }
+
+* Para realizar **Login** no Canto Superior Direito da Janela
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github01.PNG" align="right" style="height: 64px"/>
+
+
+
+
+
 
 ![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github002.PNG)
 
+
+
+
+# Posts
+
+
+- Visto o projecto não ter uma base de dados, de modo a melhorar a performance e agilidade do website, as imagens de publicação aconselham-se a ser imagens provenientes de outras plataformas que a alojam (facebook, instagram ...) logo as imagens serám passadas pelo seu URL.
+
+
+ eg. 
+
+
+https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_978080268019378688_n.jpg?_nc_cat=104&_nc_sid=730e14&_nc_ohc=LYv0tBnfD74AX_Ofbwt&_nc_ht=scontent.flis9-1.fna&oh=65a72279b5e0ba3ceaf69bef82527c1b&oe=5F77B41A
+
+
+> ###  Este Url foi retirado da pagina do facebook de Gdr Verderena
+>  basta que com o clique direito do rato selecionar: **Copiar Endereço da imagem** ou **Abrir Imagem num novo separador e copiar o Url** .
+
+
+
+
+
+
+
+### Post Format
+
+O formato do Ficheiro terá de seguir a mesma regra de sintax. Que será a seguinte:
+
+```
+ano-mês-dia-titulo.md
+```
+
+eg.
+
+```
+2020-09-05-titulo.md
+```
+
+### Conteudo do Post:
+ 
+- layout
+- title
+- description
+- category
+- image-url
+- tags
+
+Exemplo:
+
+```markdown
+---
+layout: post
+title: "Responsive Web Design (RWD)"
+date: 2020-09-07
+author: João Gomes
+description: It'll blow your mind.
+featured-image: https://via.placeholder.com/2000?text=Visitem+gdr-verderena.github.io
+categories: Informação
+tags: desporto atletismo futsal
+ 
+---
+```
+
+[EXEMPLO DE ESCRITA DE UM POST](https://github.com/GDR-Verderena/gdr-verderena.github.io/wiki/Posts)
 
 ![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github02.PNG) 
 ![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github03.PNG) 
@@ -104,6 +175,8 @@ Realizar Login Na página no Canto Superior Direito
 
 ![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github08.PNG?sanitize=true.svg "GDR-DOCS" ) 
 ![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github09.PNG?sanitize=true.svg "GDR-DOCS" ) 
+
+
 
 
 
