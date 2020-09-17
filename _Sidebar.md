@@ -1,6 +1,6 @@
 ### [Home](home)
 
-### [Relátorio de Utilizador](Relátorio-de-Utilizador)
+### [Manual de Utilizador](Manual-de-Utilizador)
 
 ---
 #### [Post](Posts)
