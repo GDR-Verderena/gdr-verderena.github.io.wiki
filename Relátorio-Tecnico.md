@@ -158,6 +158,14 @@ Deste modo o custo será diminuído pela não utilização de um servidor SMTP, 
 
 # Glossário
 
+___
+
+
+Este é um documento sobre os levantamentos de requisitos levantados e  discutidos : 
+
+
+Para aceitar este documento , assine aqui e devolva: _____________________________________________________________________
+
 
 
 
