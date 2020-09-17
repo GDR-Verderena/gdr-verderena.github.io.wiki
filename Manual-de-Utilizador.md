@@ -86,14 +86,14 @@ Ir a [https://github.com/GDR-Verderena/gdr-verderena.github.io](https://github.c
 
 * Para realizar **Login** no Canto Superior Direito da Janela
 
-<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github01.PNG" align="right" style="height: 64px"/>
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github01.PNG"  width="50%" />
 
 
 
 
 
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github002.PNG"  width="50%" />
 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github002.PNG)
 
 
 
@@ -160,12 +160,13 @@ tags: desporto atletismo futsal
 
 [EXEMPLO DE ESCRITA DE UM POST](https://github.com/GDR-Verderena/gdr-verderena.github.io/wiki/Posts)
 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github02.PNG) 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github03.PNG) 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github04.PNG) 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github05.PNG) 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github06.PNG) 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github07.PNG) 
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github02.PNG"  width="50%" />
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github03.PNG"  width="50%" />
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github04.PNG"  width="50%" />
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github05.PNG"  width="50%" />
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github06.PNG"  width="50%" />
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github07.PNG"  width="50%" />
+
 
 
 
@@ -173,8 +174,9 @@ tags: desporto atletismo futsal
 
 ## Website
 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github08.PNG?sanitize=true.svg "GDR-DOCS" ) 
-![github](https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github09.PNG?sanitize=true.svg "GDR-DOCS" ) 
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github08.PNG"  width="50%" />
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github09.PNG"  width="50%" />
+
 
 
 
