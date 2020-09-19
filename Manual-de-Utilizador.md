@@ -137,7 +137,9 @@ eg.
 
 > ### ano-mês-dia-titulo.md
 
-> Atenção O nome do ficheiro terá de seguir a norma para que possa ser renderizador correctamente
+> Atenção O nome do ficheiro terá de seguir a norma para que possa ser renderizador corretamente
+
+
 
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github05.PNG"  width="50%" />
 
@@ -154,6 +156,9 @@ Para escrever um post existem atributos que queiramos inserir
 - description: < descrição do post >
 - featured-image: < url da imagem de thumbnail >
 - tags: < tags >
+
+
+
 
 
 - Este conteúdos no topo da página sempre entre  os 3 hífens `---  <atributos> --- `
@@ -179,6 +184,23 @@ Estes atributos são nomeadamente o autor, as tags a imagem de thumbnail passada
 são fundamentais para a criação de um post esteticamente atraente.
 
 e têm a sua sintax própria colocados como na disposição acima
+
+
+> Atenção as tags existentes são neste momento 
+
+-atletismo
+
+-celebração
+
+-coletividade 
+
+-desporto
+
+-futsal
+
+-informação
+
+-marcha
 
 
 
@@ -211,13 +233,19 @@ https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_97808
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github07.PNG"  width="50%" />
 
 
+> ###  Ao clicar em preview irá verificar como o documento irá ficar.
+
 
 
 # Output
 
 ## Website
 
+> ### - O conteúdo/Noticia irá ficar disponível entre 1 a 2 min. 
+
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github08.PNG"  width="50%" />
+
+> ### - O conteúdo/Noticia após ser renderizado. 
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github09.PNG"  width="50%" />
 
 
