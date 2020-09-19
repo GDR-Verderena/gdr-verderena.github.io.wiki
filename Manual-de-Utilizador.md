@@ -313,6 +313,7 @@ As aplicações nativas destacam-se das web apps pela sua profundidade e qualida
 
 
 
+[Developer: João Gomes ](https://github.com/Joaosilgo)
 
 
 
