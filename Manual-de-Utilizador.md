@@ -257,6 +257,36 @@ Uma web app distingue-se de uma aplicação nativa pelas suas capacidades de ser
 As aplicações nativas destacam-se das web apps pela sua profundidade e qualidade na experiência de utilização. O facto de serem desenvolvidas propositadamente para um certo sistema operativo e para um certo espetro de dispositivos concede possibilidades mais interessantes. Ao serem instaladas no dispositivo permite que tenham acesso a sensores do dispositivo, notificações, execução offline e em segundo plano, performance tipicamente superior… Tudo com vista em proporcionar uma experiência de utilização superior face às web apps, mais fluida e natural. Ao não estarem disponíveis através de um URL, por norma estão centralizadas e agrupadas em lojas de aplicações, outra caraterística mais amigável para o utilizador.
 
 
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_1.jpg"  width="25%" />
+
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_2.jpg"  width="25%" />
+
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_3.jpg"  width="25%" />
+
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_4.jpg"  width="25%" />
+
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_5.jpg"  width="25%" />
+
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_6.jpg"  width="25%" />
+
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_7.jpg"  width="25%" />
+
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_8.jpg"  width="25%" />
+
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_9.jpg"  width="25%" />
+
+
+
+
+
 
 
 
