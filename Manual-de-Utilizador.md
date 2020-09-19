@@ -227,18 +227,11 @@ https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_97808
 
 [EXEMPLO DE ESCRITA DE UM POST](https://github.com/GDR-Verderena/gdr-verderena.github.io/wiki/Posts)
 
-[Guia de MarkdownT](https://guides.github.com/features/mastering-markdown/)
+[Guia de Markdown](https://guides.github.com/features/mastering-markdown/)
 
 
 
 
-> ###  Este Url foi retirado da pagina do Facebook de Gdr Verderena
->  Basta que com o clique direito do rato selecionar: **Copiar Endereço da imagem**
-
- ou 
-
-
-> **Abrir Imagem num novo separador e copiar o Url** .
 
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github07.PNG"  width="50%" />
 
