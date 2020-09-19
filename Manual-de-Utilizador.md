@@ -249,6 +249,14 @@ https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_97808
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github09.PNG"  width="50%" />
 
 
+# PWA - Progressive Web App
+
+
+Uma web app distingue-se de uma aplicação nativa pelas suas capacidades de ser executada em várias plataformas, independentemente do sistema operativo, pois é executada na web através do browser. Isto dispensa a instalação de uma aplicação, estando acessível através do típico URL, o que poupará recursos e memória no dispositivo. Para além disso, alterações e atualizações numa web app são facilmente aplicadas e aprovadas para implementação junto do utilizador. A utilização do browser e de web apps é mais comum no computador, ao passo que as aplicações nativas estão enraizadas nos nossos smartphones.
+
+As aplicações nativas destacam-se das web apps pela sua profundidade e qualidade na experiência de utilização. O facto de serem desenvolvidas propositadamente para um certo sistema operativo e para um certo espetro de dispositivos concede possibilidades mais interessantes. Ao serem instaladas no dispositivo permite que tenham acesso a sensores do dispositivo, notificações, execução offline e em segundo plano, performance tipicamente superior… Tudo com vista em proporcionar uma experiência de utilização superior face às web apps, mais fluida e natural. Ao não estarem disponíveis através de um URL, por norma estão centralizadas e agrupadas em lojas de aplicações, outra caraterística mais amigável para o utilizador.
+
+
 
 
 
