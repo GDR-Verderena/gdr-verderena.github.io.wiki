@@ -224,6 +224,8 @@ https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_97808
 
 [EXEMPLO DE ESCRITA DE UM POST](https://github.com/GDR-Verderena/gdr-verderena.github.io/wiki/Posts)
 
+[Guia de MarkdownT](https://guides.github.com/features/mastering-markdown/)
+
 
 
 
