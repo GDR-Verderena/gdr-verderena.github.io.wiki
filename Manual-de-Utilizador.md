@@ -78,7 +78,7 @@ Os sites gerados por meio deste serviço são hospedados como subdomínios do do
 
 # Utilização
 
- Visto que a estrutura do projeto é composta por 4 ficheiros distintos, para cada maquina temos de configurar o path ou o caminho da diretória desses ficheiros então a alteração a realizar deverá alterar o *Path* no ficheiro Projeto.Lisp
+
 
 
 > ### -Ir a [https://github.com/GDR-Verderena/gdr-verderena.github.io](https://github.com/GDR-Verderena/gdr-verderena.github.io)
@@ -99,10 +99,10 @@ Os sites gerados por meio deste serviço são hospedados como subdomínios do do
 
 
 
-# Posts
+# Posts/Noticias
 
 
-- A unica pasta que é editável é a pasta **_posts** onde se irá adicionar editar posts.
+-A única pasta que é editável é a pasta **_posts** onde se irá adicionar editar posts.
 
 > ### Ir á pasta **_posts**
 
@@ -143,7 +143,7 @@ eg.
 
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github05.PNG"  width="50%" />
 
-### Post Format
+### Post/Noticia Formato
 
 Para escrever um post existem atributos que queiramos inserir 
 
@@ -229,13 +229,18 @@ https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_97808
 
 
 
-> ###  Este Url foi retirado da pagina do facebook de Gdr Verderena
->  Basta que com o clique direito do rato selecionar: **Copiar Endereço da imagem** ou **Abrir Imagem num novo separador e copiar o Url** .
+> ###  Este Url foi retirado da pagina do Facebook de Gdr Verderena
+>  Basta que com o clique direito do rato selecionar: **Copiar Endereço da imagem**
+
+ ou 
+
+
+> **Abrir Imagem num novo separador e copiar o Url** .
 
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github07.PNG"  width="50%" />
 
 
-> ###  Ao clicar em preview irá verificar como o documento irá ficar.
+> ###  Ao clicar em "Preview" irá verificar como o documento irá ficar.
 
 
 
@@ -265,19 +270,18 @@ As aplicações nativas destacam-se das web apps pela sua profundidade e qualida
 
 #### Android
 
-1. Install a PWA
-2. On your Android device, open Chrome Chrome.
-3. Go to a website you want to install.
-4. Tap Add to home screen.
-5. Follow the onscreen instructions to install.
+
+1. Em seu dispositivo Android, abra o Chrome Chrome.
+2. Vá para o site que deseja instalar.
+3. Toque em Adicionar à tela inicial.
+4. Siga as instruções na tela para instalar.
 
 #### Desktop
 
-1. On your computer, open Chrome.
-2. Go to a website you want to install.
-3. At the top right of the address bar, click Install Add .
-4. Follow the onscreen instructions to install the PWA.
-
+1. No seu computador, abra o Chrome.
+2. Vá para o site que deseja instalar.
+3. No canto superior direito da barra de endereço, clique em Instalar Adicionar.
+4. Siga as instruções na tela para instalar o PWA.
 
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_1.jpg"  width="25%" />
 
