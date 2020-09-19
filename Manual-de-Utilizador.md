@@ -257,6 +257,26 @@ Uma web app distingue-se de uma aplicação nativa pelas suas capacidades de ser
 As aplicações nativas destacam-se das web apps pela sua profundidade e qualidade na experiência de utilização. O facto de serem desenvolvidas propositadamente para um certo sistema operativo e para um certo espetro de dispositivos concede possibilidades mais interessantes. Ao serem instaladas no dispositivo permite que tenham acesso a sensores do dispositivo, notificações, execução offline e em segundo plano, performance tipicamente superior… Tudo com vista em proporcionar uma experiência de utilização superior face às web apps, mais fluida e natural. Ao não estarem disponíveis através de um URL, por norma estão centralizadas e agrupadas em lojas de aplicações, outra caraterística mais amigável para o utilizador.
 
 
+## Instalação
+
+### No Chrome
+
+#### Android
+
+1. Install a PWA
+2. On your Android device, open Chrome Chrome.
+3. Go to a website you want to install.
+4. Tap Add to home screen.
+5. Follow the onscreen instructions to install.
+
+#### Desktop
+
+1. On your computer, open Chrome.
+2. Go to a website you want to install.
+3. At the top right of the address bar, click Install Add .
+4. Follow the onscreen instructions to install the PWA.
+
+
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/Screenshot_1.jpg"  width="25%" />
 
 
