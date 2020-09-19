@@ -80,17 +80,18 @@ Os sites gerados por meio deste serviço são hospedados como subdomínios do do
 
  Visto que a estrutura do projeto é composta por 4 ficheiros distintos, para cada maquina temos de configurar o path ou o caminho da diretória desses ficheiros então a alteração a realizar deverá alterar o *Path* no ficheiro Projeto.Lisp
 
-Ir a [https://github.com/GDR-Verderena/gdr-verderena.github.io](https://github.com/GDR-Verderena/gdr-verderena.github.io)
+
+> ### -Ir a [https://github.com/GDR-Verderena/gdr-verderena.github.io](https://github.com/GDR-Verderena/gdr-verderena.github.io)
 
 
 
-* Para realizar **Login** no Canto Superior Direito da Janela
+> ### -Para realizar **Login** clique no Canto Superior Direito da Janela
 
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github01.PNG"  width="50%" />
 
 
 
-
+> ### -Insira os seus dados
 
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github002.PNG"  width="50%" />
 
@@ -101,27 +102,18 @@ Ir a [https://github.com/GDR-Verderena/gdr-verderena.github.io](https://github.c
 # Posts
 
 
-- Visto o projecto não ter uma base de dados, de modo a melhorar a performance e agilidade do website, as imagens de publicação aconselham-se a ser imagens provenientes de outras plataformas que a alojam (facebook, instagram ...) logo as imagens serám passadas pelo seu URL.
+- A unica pasta que é editável é a pasta **_posts** onde se irá adicionar editar posts.
+
+> ### Ir á pasta **_posts**
 
 
- eg. 
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github02.PNG"  width="50%" />
 
+-Como conseguimos observar está pasta agrupa todos os posts criados e tem todos a mesmo formato.
 
-https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_978080268019378688_n.jpg?_nc_cat=104&_nc_sid=730e14&_nc_ohc=LYv0tBnfD74AX_Ofbwt&_nc_ht=scontent.flis9-1.fna&oh=65a72279b5e0ba3ceaf69bef82527c1b&oe=5F77B41A
+-Os postos serão filtrados a partir da sua data
 
-
-> ###  Este Url foi retirado da pagina do facebook de Gdr Verderena
->  basta que com o clique direito do rato selecionar: **Copiar Endereço da imagem** ou **Abrir Imagem num novo separador e copiar o Url** .
-
-
-
-
-
-
-
-### Post Format
-
-O formato do Ficheiro terá de seguir a mesma regra de sintax. Que será a seguinte:
+-O formato do Ficheiro terá de seguir a mesma regra de sintax. Que será a seguinte:
 
 ```
 ano-mês-dia-titulo.md
@@ -133,14 +125,39 @@ eg.
 2020-09-05-titulo.md
 ```
 
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github03.PNG"  width="50%" />
+
+> ### Clique no botão "Add File" 
+> ### E Posterioremente "Create New File"
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github04.PNG"  width="50%" />
+
+> ### Insira o nome do ficheiro com a sintax acima referida
+
+> ### ano-mês-dia-titulo.md
+
+> Atenção O nome do ficheiro terá de seguir a norma para que possa ser renderizador correctamente
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github05.PNG"  width="50%" />
+
+### Post Format
+
+Para escrever um post existem atributos que queiramos inserir 
+
 ### Conteudo do Post:
  
-- layout
-- title
-- description
-- category
-- image-url
-- tags
+- layout: post
+- title: < titulo >
+- date:  < data : ano-mes-dia>
+- author:  < autor >
+- description: < descrição do post >
+- featured-image: < url da imagem de thumbnail >
+- tags: < tags >
+
+
+- Este conteúdos no topo da página sempre entre  os 3 hífens `---  <atributos> --- `
+
 
 Exemplo:
 
@@ -152,19 +169,45 @@ date: 2020-09-07
 author: João Gomes
 description: It'll blow your mind.
 featured-image: https://via.placeholder.com/2000?text=Visitem+gdr-verderena.github.io
-categories: Informação
 tags: desporto atletismo futsal
  
 ---
 ```
 
+Estes atributos são nomeadamente o autor, as tags a imagem de thumbnail passada como url... 
+
+são fundamentais para a criação de um post esteticamente atraente.
+
+e têm a sua sintax própria colocados como na disposição acima
+
+
+
+
+-Visto o projecto não ter uma base de dados, de modo a melhorar a performance e agilidade do website, as imagens de publicação aconselham-se a ser imagens provenientes de outras plataformas que a alojam (facebook, instagram ...) logo as imagens serám passadas pelo seu URL.
+
+
+ eg. 
+
+
+https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_978080268019378688_n.jpg?_nc_cat=104&_nc_sid=730e14&_nc_ohc=LYv0tBnfD74AX_Ofbwt&_nc_ht=scontent.flis9-1.fna&oh=65a72279b5e0ba3ceaf69bef82527c1b&oe=5F77B41A
+
+
+> ###  Este Url foi retirado da pagina do facebook de Gdr Verderena
+>  Basta que com o clique direito do rato selecionar: **Copiar Endereço da imagem** ou **Abrir Imagem num novo separador e copiar o Url** .
+
+
+<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github06.PNG"  width="75%" />
+
+
+
 [EXEMPLO DE ESCRITA DE UM POST](https://github.com/GDR-Verderena/gdr-verderena.github.io/wiki/Posts)
 
-<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github02.PNG"  width="50%" />
-<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github03.PNG"  width="50%" />
-<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github04.PNG"  width="50%" />
-<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github05.PNG"  width="50%" />
-<img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github06.PNG"  width="50%" />
+
+
+
+> ###  Este Url foi retirado da pagina do facebook de Gdr Verderena
+>  Basta que com o clique direito do rato selecionar: **Copiar Endereço da imagem** ou **Abrir Imagem num novo separador e copiar o Url** .
+
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github07.PNG"  width="50%" />
 
 
