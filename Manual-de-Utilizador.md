@@ -102,7 +102,7 @@ Os sites gerados por meio deste serviço são hospedados como subdomínios do do
 
 
 
-# Posts/Noticias
+# 1. Posts/Noticias
 
 
 -A única pasta que é editável é a pasta **_posts** onde se irá adicionar editar posts.
@@ -250,6 +250,150 @@ https://scontent.flis9-1.fna.fbcdn.net/v/t1.0-9/115777476_3524332650932706_97808
 
 > ### - O conteúdo/Noticia após ser renderizado. 
 <img src="https://raw.githubusercontent.com/GDR-Verderena/GDR-DOCS/master/img/github09.PNG"  width="50%" />
+
+# 2. **Actividades**
+
+Todos os Ficheiro de Actividades estão agrupadas na pasta "_actividades", é lá onde se pode criar uma nova Actividade
+
+O nome do  ficheiro do Post será constituido por ( tituloDaActividade.md )
+
+A terminação do ficheiro será sempre .md ou .MD ou .markdown
+
+Uma Actividade será constituido por:
+
+- layout: actividade (palavra "actividade" para que o documento seja renderizado como uma actividade é obrigatório este campo *Obrigátorio)
+- name: (Titulo da actividade em questão *Optional)
+- desciption: (Descrição da actividade em questão *Optional)
+- button_info: (Texto do Butão para Contactos *Optional)
+- link_image: (link externo de uma imagem *Optional)
+
+### Exemplo de uma Actividade
+
+````markdown
+---
+layout: actividade
+name: Atletismo
+desciption: Desporto que pode ser praticado individualmente mas que integrado na nossa equipa vai ser mais motivador, vem treinar connosco
+button_info: Inscrição
+link_image: https://raw.githubusercontent.com/GDR-Verderena/gdr-verderena.github.io/master/assets/img/more-service-3.jpg
+---
+
+
+# Um Exemplo de Um Titulo
+
+## Um Subtitulo
+
+Lorem markdownum carpsit, totumque surrexit Imbreus certamen. Dant quod sensit,
+tela, iterum, per munus tremenda comites Alpes. Quae fronde erit divisque
+nullis, ait foret refugis procul ab.
+
+## Outro Subtitulo
+
+Generis ut raptor penatibus habebam pennis sede flamine imis transtulit genas
+glomerari Hectore? Glaebis Nil *anguis habent* meos puerile tertia dedit in
+facta: quo exul violentior habet nostris. Ima rector nox fulgentis emergit.
+**Suae** patrem, leni.
+````
+
+É possivel que demore 1 ou 2 min. para que o novo ficheiro seja renderizado
+
+
+# 3.  **Staff**
+
+Todos as Fichas da consituição estão agrupadas na pasta "_staff_members", é lá onde se pode criar uma nova Fichas de Equipa (actualmente está apenas um ficheiro orgaos.md onde este pode ser editado ou poderá se juntar + ficheiros )
+
+O nome da Fichas de Orgãos será constituido por ( nomesBlaBlaQualquer.md )
+
+A terminação das Fichas será sempre .md ou .MD ou .markdown
+
+Uma Fichas será constituida por:
+
+raw markdoen poderá ser editado da forma que o utilizador quiser
+
+### Exemplo de uma Ficha de um membro da equipa técnica
+
+````markdown
+### Direção Verderena
+
+<br>
+
+##### Vitor Francisco da Conceição Amorim Correia
+###### Presidente da Direção
+
+
+ <br>
+ 
+##### António Joaquim Inácio Matias
+###### Vice-Presidente 
+
+ <br>
+ 
+##### Ana Fernanda Nascimento Ferreira da Silva
+###### Tesoureiro 
+
+ <br>
+ 
+##### Isabel Maria P. A. Castro Freitas                                    
+###### Vice–Tesoureiro 
+
+ <br>
+ 
+````
+
+É possivel que demore 1 ou 2 min. para que o novo ficheiro seja renderizado
+
+
+## 4.  **Produtos**
+
+Todos os Produtos estão agrupados na pasta "_products", é lá onde se pode criar um novo Produto
+
+O nome do Produto será constituido por ( nomesBlaBlaQualquerDoProduto.md )
+
+A terminação dos Ficheiros será sempre .md ou .MD ou .markdown
+
+Um Ficheiros será constituida por:
+
+- layout: product (O layout será sempre product para que seja renderizado um página *obrigátorio)
+- name: (Nome do Produto *opcional)
+- description: (Descrição do Produto *opcional)
+- price: (Preço do Produto *opcional)
+- featured_image_path: (Link externo da imagem *opcional)
+
+### Exemplo de uma Ficha de um produto
+
+````markdown
+---
+layout: product
+name: Porta Chaves
+description: Porta Chaves Aluminio
+price: '999.00'
+featured_image_path: https://gdrverderena.pt/assets/img/more-service-3.jpg
+
+---
+
+ # Titulo eXemplo BlBla
+
+ Le Lorem Ipsum est simplement du faux texte employé dans la composition et la mise en page avant impression. Le Lorem Ipsum est le faux texte standard de l'imprimerie depuis les années 1500, quand un peintre anonyme assembla ensemble des morceaux de texte pour réaliser un livre spécimen de polices de texte. Il n'a pas fait que survivre cinq siècles, mais s'est aussi adapté à la bureautique informatique, sans que son contenu n'en soit modifié. Il a été popularisé dans les années 1960 grâce à la vente de feuilles Letraset contenant des passages du Lorem Ipsum, et, plus récemment, par son inclusion dans des applications de mise en page de texte, comme Aldus PageMaker.
+ 
+
+
+## SubTitulo Exemplo
+
+Lorem markdownum Italiae tempore latebat speciosam illa ut cantu in mentior,
+simulacraque monte, et, suum et. Eligit angebar adversaque Pelasgos data
+taurorum quid quandoquidem circum abluere; aufer lacus Lyncestius cecidit, sua
+crudelis certo? Umeri nunc alvum et quae ne perde Agenorides flore, si sub dea an silvamque
+media mortale. Vocalis enim mora suae vitatumque ossibus?
+
+- Menti oraque te amplectimur illud
+- Uberior saevit stimulis litus caerulus
+- Sol cadunt
+- Bello receptus posse sinuavi
+- Factas arte
+
+````
+
+É possivel que demore 1 ou 2 min. para que o novo ficheiro seja renderizado
 
 
 # PWA - Progressive Web App
